@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqj8x7k3m4n5o"]
+
+[ext_resource type="PackedScene" uid="uid://battle_scene_123" path="res://scenes/battle_scene.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/test/battle_test.gd" id="2"]
+
+[node name="Main" type="Node"]
+
+[node name="BattleScene" parent="." instance=ExtResource("1")]
+
+[node name="BattleTest" type="Node" parent="."]
+script = ExtResource("2")
+
